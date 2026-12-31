@@ -17,7 +17,7 @@ const Projects = ({ onClose, onOpen, setValue, dialog }) => {
               <p className="text">Actions</p>
             </div>
             <div className="buttonbox" onClick={ () => { 
-              navigator.clipboard.writeText('https://yashk1299.github.io/portfolio/');
+              navigator.clipboard.writeText('https://whykothari.com/');
               onClose();
             }}>
               <button className="button">Copy URL</button>
